@@ -1,1 +1,0 @@
-You have the option to join voice chat or text chat. Video is not supported and never will be.
