@@ -1,0 +1,1 @@
+Multiplayer was an addition that let you play with friends with chatting and realtime.
